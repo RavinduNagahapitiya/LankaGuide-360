@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+*.pyc
+node_modules
+automation/screenshots
+scraper/.cache
+assets/uploads/*
+!assets/uploads/.gitkeep
+*.log
+.DS_Store

@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Scraper / automation artefacts
+scraper/.cache/
+automation/screenshots/
+automation/*.log
+
+# Uploaded trip photos (keep the folder, ignore contents)
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets
+config/secrets.local.php
+
+k8s/secret.yaml
+
+assets/img/photo-sync.log

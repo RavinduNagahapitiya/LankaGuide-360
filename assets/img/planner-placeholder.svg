@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" rx="48" fill="#0f3d2e"/>
+  <rect x="42" y="42" width="1116" height="716" rx="36" fill="url(#g)"/>
+  <path d="M0 570 C180 500 260 480 420 540 C560 590 760 650 1200 520 L1200 800 L0 800 Z" fill="#1f8f62" opacity="0.85"/>
+  <path d="M0 640 C180 600 340 560 500 620 C650 675 860 735 1200 620 L1200 800 L0 800 Z" fill="#3acb8d" opacity="0.8"/>
+  <circle cx="930" cy="220" r="110" fill="#f4c542" opacity="0.9"/>
+  <path d="M180 260 L330 160 L420 240 L520 150 L650 260 L760 210 L910 310 L910 420 L180 420 Z" fill="#f5e7a3" opacity="0.35"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">LankaGuide 360</text>
+  <text x="600" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#dff8ef">Curated Sri Lanka journeys</text>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#175d40"/>
+      <stop offset="100%" stop-color="#0a3627"/>
+    </linearGradient>
+  </defs>
+</svg>
